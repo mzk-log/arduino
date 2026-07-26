@@ -484,6 +484,25 @@ pre code {
 .affiliate-widget {
     margin: 16px 0 0;
 }
+.store-link-wrap {
+    margin: 12px 0 0;
+}
+.store-link {
+    display: inline-block;
+    padding: 10px 16px;
+    border-radius: 4px;
+    color: #fff;
+    font-weight: bold;
+    text-decoration: none;
+}
+.store-link:hover {
+    opacity: 0.92;
+    text-decoration: none;
+}
+.store-link-amazon {
+    background-color: #ff9900;
+    color: #111;
+}
 .purchase-section {
     margin: 28px 0;
     padding: 18px 20px;
