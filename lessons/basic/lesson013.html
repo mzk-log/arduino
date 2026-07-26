@@ -89,6 +89,23 @@ void loop() {
         <p>オンボードLEDが、およそ1秒点灯・1秒消灯をくり返したら大成功です！</p>
     </div>
 
+    <div class="intro-box">
+        <strong>ある人だけ：電源だけでも動く？</strong>
+        <p>プログラムをパソコンから書き込んだあと、USBをパソコンから外し、<strong>モバイルバッテリー</strong>など、ArduinoのUSB端子にささる電源につなぎ直してみましょう（保護者の人と一緒に）。</p>
+        <p>USB充電器でも、<strong>Arduinoの端子にささる場合は</strong>同じように試してかまいません。形が合わずにつながらない充電器も多いので、無理につなげないでください。</p>
+        <p>※充電だけできるケーブル（データが通らないケーブル）では、パソコンへの書き込みが失敗することがあります。書き込みにはデータ通信できるUSBケーブルを使ってください。</p>
+        <p>電源だけにつないでも、オンボードLEDが点滅し続ければ成功です。プログラムは基板の中に残っていて、電源が入れば動き続けます。</p>
+    </div>
+    <p><strong>考えてみよう：</strong>Arduinoをモバイルバッテリー（やUSB電源）につないだままでは、どうすればプログラムを書き換えられるでしょうか？</p>
+    <details class="answer-details">
+        <summary>ヒントを見る</summary>
+        <p><strong>ヒント：</strong>電源だけでは、新しいプログラムをパソコンからArduino基板に入れる道がありません。</p>
+    </details>
+    <details class="answer-details">
+        <summary>答えを見る</summary>
+        <p><strong>答え：</strong>Arduinoをもう一度パソコンにつないで書き込み（→）をします。電源だけでは書き換えできません。プログラムは基板に残りますが、入れる道はパソコン側です。</p>
+    </details>
+
     <h3>6. コード解説</h3>
     <ul>
         <li><strong><code>void setup() { ... }</code></strong><br>朝の会。LED用ピンの準備を1回だけします。</li>

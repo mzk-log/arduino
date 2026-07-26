@@ -124,12 +124,22 @@
         <img src="../assets/images/start/04-ide-language.png" alt="Arduino IDEのPreferences画面。Languageが日本語、OKボタンが赤枠で示されている">
     </figure>
 
-    <h3>3. Arduino本体をパソコンにつなぐ</h3>
+    <h3 id="why-connect">3. Arduino本体をパソコンにつなぐ</h3>
     <p>USBケーブルでArduinoとパソコンをつなぎます。電源ランプが点灯することを確認してください。</p>
     <figure class="shot">
         <figcaption>Arduino互換品（Nano系）にUSBケーブルをつなぎ、電源ランプ（POW）が点灯していることを確認する</figcaption>
         <img src="../assets/images/start/05-board-usb-connect.jpg" alt="Arduino互換のNano系基板にUSBケーブルをつなぎ、電源ランプが点灯している様子">
     </figure>
+    <div class="intro-box">
+        <strong>なぜパソコンとつなぐの？</strong>
+        <p>USBケーブルは、パソコンとArduinoをつなぐ「道」です。おもに次の3つのために使います。</p>
+        <ul>
+            <li><strong>Arduinoに電源を入れる</strong>（パソコンからArduinoへ電源を供給する）</li>
+            <li><strong>プログラムをパソコンからArduino基板に入れる</strong>（書き込む）</li>
+            <li><strong>パソコンとArduinoのあいだで数値や文字などのデータをやり取りする</strong>（シリアルモニタなど）</li>
+        </ul>
+        <p>プログラムを書く・送る・画面で見るのは<strong>パソコン</strong>、実際に動く場所は<strong>Arduino基板</strong>です。</p>
+    </div>
 
     <h3>4. ボードとポートを選ぶ</h3>
     <p>Arduino IDEで、使っている基板の種類と接続ポートを選びます。（ここからは日本語メニュー想定）</p>
@@ -149,8 +159,16 @@
         <img src="../assets/images/start/07-port-select.png" alt="ツールメニューのポートからCOM4を選んでいる画面">
     </figure>
 
-    <h3>5. サンプルを書き込んでみる</h3>
+    <h3 id="verify-upload">5. サンプルを書き込んでみる</h3>
     <p>最初の確認として、LED点滅（Blink）などのサンプルをArduinoへ書き込みます。</p>
+    <div class="hint-box">
+        <strong>検証と書き込みのちがい：</strong>
+        <p>人が読むプログラムは、人にはわかりやすい形で書かれています。でも Arduino のようなコンピュータはそのままでは動けません。そのため、パソコン側で次の2段階があります。</p>
+        <ul>
+            <li><strong>検証（✓）</strong>：まちがないかを調べ、コンピュータがわかる形に<strong>翻訳してまとめる</strong>。まだ基板の中には入りません。</li>
+            <li><strong>書き込み（→）</strong>：まとめたプログラムをUSBで<strong>パソコンからArduino基板の中に入れる</strong>。入れたあとは、基板の上で動きます。</li>
+        </ul>
+    </div>
     <ol>
         <li><strong>ファイル</strong> → <strong>スケッチ例</strong> → <strong>01.Basics</strong> → <strong>Blink</strong> を開く</li>
         <li>チェック（検証）を行う</li>

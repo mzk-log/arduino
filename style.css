@@ -81,6 +81,21 @@ h4 {
     margin: 15px 0;
     border-radius: 4px;
 }
+.answer-details {
+    margin: 8px 0 16px;
+    padding: 10px 12px;
+    background-color: #f7f7f7;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+.answer-details summary {
+    cursor: pointer;
+    color: #055a8c;
+    font-weight: bold;
+}
+.answer-details p {
+    margin: 10px 0 0;
+}
 ul, ol {
     padding-left: 20px;
 }
